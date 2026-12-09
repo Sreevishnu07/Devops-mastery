@@ -1197,6 +1197,31 @@ The roadmap will then integrate Terraform with **Ansible, Puppet, and Nagios**, 
 
 - **4.4 End-to-End Nagios Core, NRPE, Puppet Integration, and Live Infrastructure Health Monitoring:** Integrated the Puppet-managed agent with Nagios Core on the master, defining the monitored host and service objects for PING, HTTP, NRPE Load, and NRPE Disk checks. Configured Nagios command execution for direct ICMP and HTTP checks alongside NRPE-based remote plugin execution through TCP port `5666`. Verified Puppet-managed NRPE configuration, NRPE service availability, remote command execution, Apache availability, and master-to-agent connectivity. Validated the complete infrastructure monitoring pipeline from Nagios Core to NRPE on the Puppet-managed agent while confirming that Puppet remained responsible for the declarative configuration and service state. Troubleshot Puppet certificate and hostname resolution issues, NRPE connectivity and configuration problems, Apache/Nagios web-server access restrictions, and bootstrap execution failures, ultimately confirming successful end-to-end monitoring with the Puppet-managed agent reporting healthy PING, HTTP, NRPE Load, and NRPE Disk services through the live Nagios web dashboard.
 
+## AWS Infrastructure Engineering and Terraform Practicals
+
+A collection of hands-on AWS infrastructure projects built with Terraform, exploring network architecture, infrastructure provisioning, configuration management, monitoring, and secure communication between distributed environments.
+
+### 1. Production VPC Infrastructure
+[terraform-vpc-production](https://github.com/Sreevishnu07/terraform-vpc-production)
+
+Designed an AWS VPC foundation with public and private subnets across availability zones, Internet Gateway routing, separate route-table configurations, and secured EC2 provisioning.
+
+### 2. Centralized Nagios Monitoring Infrastructure
+[terraform-nagios-monitoring](https://github.com/Sreevishnu07/terraform-nagios-monitoring)
+
+Provisioned a Nagios Core monitoring server and a separate Linux monitoring target on AWS, integrating NRPE-based checks, host monitoring, security-group isolation, and automated instance bootstrapping.
+
+### 3. Puppet Configuration Management & Nagios Integration
+[terraform-puppet-nagios](https://github.com/Sreevishnu07/terraform-puppet-nagios)
+
+Built a multi-AZ AWS environment integrating Puppet Server-Agent configuration management with Nagios Core monitoring, demonstrating certificate-based agent registration, configuration enforcement, and centralized infrastructure monitoring.
+
+### 4. AWS VPC Peering for Ansible Infrastructure
+[terraform-ansible-vpc-peering](https://github.com/Sreevishnu07/terraform-ansible-vpc-peering)
+
+Designed two independent AWS VPCs connected through VPC Peering, with non-overlapping CIDR ranges, bidirectional route-table entries, security-group referencing, and private-IP-based Ansible management connectivity.
+
+
 ---
 
 ## Unit 4: Configuration Management and Automation with Ansible
