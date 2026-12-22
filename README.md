@@ -1368,11 +1368,11 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 **Topics Covered**
 
-- **1.1 Module-Based Puppet Architecture and Centralized Configuration Management:** Designed a reusable Puppet module with `site.pp`, `init.pp`, multiple manifests, and class containment using `contain`. Implemented Hiera 5 hierarchy with node-specific and common YAML data, Automatic Parameter Lookup (APL), explicit Hiera lookups, and parameterized classes.
+- **2.1 Module-Based Puppet Architecture and Centralized Configuration Management:** Designed a reusable Puppet module with `site.pp`, `init.pp`, multiple manifests, and class containment using `contain`. Implemented Hiera 5 hierarchy with node-specific and common YAML data, Automatic Parameter Lookup (APL), explicit Hiera lookups, and parameterized classes.
 
-- **1.2 Dynamic User, Group, and Filesystem Management Using Puppet:** Automated Linux group and multiple user creation, home directory management, directory provisioning, file creation, ownership, permissions, and dynamic configuration generation. Practised Hash iteration using `each`, conditional logic (`if/else`), `case` statements, and Facter-based OS and system information retrieval. Implemented custom Puppet functions for username normalization and home directory generation, including function composition.
+- **2.2 Dynamic User, Group, and Filesystem Management Using Puppet:** Automated Linux group and multiple user creation, home directory management, directory provisioning, file creation, ownership, permissions, and dynamic configuration generation. Practised Hash iteration using `each`, conditional logic (`if/else`), `case` statements, and Facter-based OS and system information retrieval. Implemented custom Puppet functions for username normalization and home directory generation, including function composition.
 
-- **1.3 Configuration-Driven Sudo Management and Resource Orchestration:** Implemented Hiera-driven sudoers configuration with restricted command-level privileges, secure file ownership and permissions, conditional resource management, resource dependencies, class ordering, and `visudo` configuration validation.
+- **2.3 Configuration-Driven Sudo Management and Resource Orchestration:** Implemented Hiera-driven sudoers configuration with restricted command-level privileges, secure file ownership and permissions, conditional resource management, resource dependencies, class ordering, and `visudo` configuration validation.
 
 ---
 
