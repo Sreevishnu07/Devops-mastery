@@ -1352,7 +1352,7 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 ## Final Armageddon Practicals for INT333
 
-   - [Nagios Final Armageddon Preparation – Part-1 (Extensive Practice: NRPE Monitoring, Puppet-Nagios Integration, Failure Simulation, and Automated Recovery)](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Nagios%20Final%20Armageddon%20Preparation%20Part-1(Puppet-nagios%20integration%20included).pdf)
+  - [Nagios Final Armageddon Preparation – Part-1 (Extensive Practice: NRPE Monitoring, Puppet-Nagios Integration, Failure Simulation, and Automated Recovery)](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Nagios%20Final%20Armageddon%20Preparation%20Part-1(Puppet-nagios%20integration%20included).pdf)
 
 **Topics Covered**
 
