@@ -1364,6 +1364,16 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **1.4 Enterprise-Grade Puppet-Nagios Integration, Failure Simulation, and Automated Recovery:** Developed a reusable Puppet `webapp` module with separate install, configuration, website, and service classes, managed Nginx packages, site configurations, EPP templates, website files, ownership, permissions, and service states, and integrated NRPE-based HTTP monitoring with Nagios. Simulated an Nginx failure, verified Nagios CRITICAL detection and email notification, enforced the desired running state through Puppet, and confirmed successful service recovery through Nagios OK status and recovery email notifications.
 
+   - [Puppet Master Practical 1 – Configuration-Driven System Configuration and User Management Using Modules, Hiera, Facter, and Custom Functions](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Final_Armageddon_Part_2_Puppet_Master_Practical_1.pdf)
+
+**Topics Covered**
+
+- **2.1 Module-Based Puppet Architecture and Centralized Configuration Management:** Designed a reusable Puppet module with `site.pp`, `init.pp`, multiple manifests, and class containment using `contain`. Implemented Hiera 5 hierarchy with node-specific and common YAML data, Automatic Parameter Lookup (APL), explicit Hiera lookups, and parameterized classes.
+
+- **2.2 Dynamic User, Group, and Filesystem Management Using Puppet:** Automated Linux group and multiple user creation, home directory management, directory provisioning, file creation, ownership, permissions, and dynamic configuration generation. Practised Hash iteration using `each`, conditional logic (`if/else`), `case` statements, and Facter-based OS and system information retrieval. Implemented custom Puppet functions for username normalization and home directory generation, including function composition.
+
+- **2.3 Configuration-Driven Sudo Management and Resource Orchestration:** Implemented Hiera-driven sudoers configuration with restricted command-level privileges, secure file ownership and permissions, conditional resource management, resource dependencies, class ordering, and `visudo` configuration validation.
+
 ---
 
 ## Philosophy
