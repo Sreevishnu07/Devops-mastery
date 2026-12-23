@@ -1374,6 +1374,16 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **2.3 Configuration-Driven Sudo Management and Resource Orchestration:** Implemented Hiera-driven sudoers configuration with restricted command-level privileges, secure file ownership and permissions, conditional resource management, resource dependencies, class ordering, and `visudo` configuration validation.
 
+- [Puppet Master Practical 2 – Nginx Web Server Deployment and System Automation](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Final-Armageddon-Part-3-Puppet-Master-Practical-2-Puppet_Nginx_Deployment_and_System_Automation.pdf)
+
+**Topics Covered**
+
+ - **3.1 Puppet-Based Nginx Deployment and Package Management:** Developed a reusable Puppet `webserver` module with separate installation, configuration, service, firewall, and Cron manifests. Automated Nginx package installation, service management, class containment using `contain`, resource dependencies, and automatic service refresh using resource notifications.
+
+- **3.2 Dynamic Web Application Deployment Using Hiera and EPP Templates:** Implemented Hiera-driven Nginx configuration using Automatic Parameter Lookup (APL), dynamically generated Nginx virtual host configurations and website pages using EPP templates, and integrated Facter system information such as hostname, IP address, and operating system. Configured `sites-available` and `sites-enabled` using symbolic links.
+
+- **3.3 Firewall Configuration and Automated System Maintenance Using Puppet:** Automated UFW installation, SSH and Nginx firewall rule configuration, and firewall activation using Puppet `exec` resources and conditional execution. Configured Puppet-managed Cron jobs for scheduled cleanup of rotated Nginx logs older than seven days, demonstrating automated system maintenance and resource dependencies.
+
 ---
 
 ## Philosophy
