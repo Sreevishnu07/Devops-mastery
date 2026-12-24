@@ -1384,6 +1384,22 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **3.3 Firewall Configuration and Automated System Maintenance Using Puppet:** Automated UFW installation, SSH and Nginx firewall rule configuration, and firewall activation using Puppet `exec` resources and conditional execution. Configured Puppet-managed Cron jobs for scheduled cleanup of rotated Nginx logs older than seven days, demonstrating automated system maintenance and resource dependencies.
 
+- [Terraform Master Practical 1 – Custom VPC, EC2 Provisioning, IAM Role Integration and S3 Remote Backend](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-4-Terraform_Custom_VPC_EC2_IAM_S3_Remote_Backend_Practical.pdf)
+
+**Topics Covered**
+
+- **4.1 Terraform Configuration and Infrastructure Provisioning:** Configured Terraform version constraints, AWS provider dependencies, input variables, `terraform.tfvars`, local values, data sources, and outputs. Implemented reusable resource naming and common tagging using Terraform locals, and used AMI data sources to dynamically discover the latest Canonical Ubuntu 22.04 image.
+
+- **4.2 Custom VPC, Public Subnet and Network Connectivity:** Provisioned a custom AWS VPC with DNS support and DNS hostnames, a public subnet, Internet Gateway, public route table, default internet route (`0.0.0.0/0`), and route table association. Established public network connectivity for EC2 deployment using an Internet Gateway and public IPv4 addressing.
+
+- **4.3 EC2 Provisioning, SSH Key Management and Security Groups:** Automated Ubuntu EC2 instance provisioning using Terraform, registered an existing Ed25519 public SSH key through the `aws_key_pair` resource, and configured a dedicated security group with restricted SSH ingress from a trusted public IP (`/32`) and outbound traffic rules. Enabled IMDSv2 enforcement, encrypted root EBS storage using GP3 volumes, and verified remote SSH connectivity to the deployed instance.
+
+- **4.4 IAM Role, Trust Policy and Instance Profile Integration:** Created an EC2-specific IAM role using a JSON-encoded trust policy that permits the EC2 service to assume the role. Attached the AWS-managed `AmazonSSMManagedInstanceCore` policy, created an IAM instance profile, and associated it with the EC2 instance. Verified IAM role creation, attached permissions, trust relationships, and EC2 role association through the AWS Management Console.
+
+- **4.5 S3 Remote Backend Configuration and Terraform State Management:** Implemented a separate backend bootstrap configuration to provision an S3 bucket dedicated to Terraform state storage. Enabled S3 bucket versioning, server-side encryption, and public access blocking. Configured the main Terraform project to use the S3 remote backend with a dedicated state object key and S3-based state locking using `use_lockfile`, and initialized the backend using `terraform init -backend-config`, demonstrating remote state management and backend bootstrapping.
+
+- **4.6 Terraform Execution Workflow and Infrastructure Verification:** Executed the complete Terraform workflow using `terraform fmt`, `terraform init`, `terraform validate`, `terraform plan`, and `terraform apply`. Verified provisioned infrastructure through Terraform outputs and the AWS Management Console, tested SSH connectivity, and examined the relationships between Terraform resources, data sources, IAM roles, instance profiles, networking components, and remote state storage.
+
 ---
 
 ## Philosophy
