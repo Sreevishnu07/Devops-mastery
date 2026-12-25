@@ -1400,7 +1400,7 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **4.6 Terraform Execution Workflow and Infrastructure Verification:** Executed the complete Terraform workflow using `terraform fmt`, `terraform init`, `terraform validate`, `terraform plan`, and `terraform apply`. Verified provisioned infrastructure through Terraform outputs and the AWS Management Console, tested SSH connectivity, and examined the relationships between Terraform resources, data sources, IAM roles, instance profiles, networking components, and remote state storage.
 
-- [Terraform Practical 5 – Local File Management, S3 Bucket Provisioning and Object Upload/Retrieval](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-Part-5-Terraform_Local_File_S3_Upload_Get_Practical.pdf)
+- [Terraform Master Practical 2 – Local File Management, S3 Bucket Provisioning and Object Upload/Retrieval](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-Part-5-Terraform_Local_File_S3_Upload_Get_Practical.pdf)
 
 **Topics Covered**
 
