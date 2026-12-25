@@ -1400,6 +1400,16 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **4.6 Terraform Execution Workflow and Infrastructure Verification:** Executed the complete Terraform workflow using `terraform fmt`, `terraform init`, `terraform validate`, `terraform plan`, and `terraform apply`. Verified provisioned infrastructure through Terraform outputs and the AWS Management Console, tested SSH connectivity, and examined the relationships between Terraform resources, data sources, IAM roles, instance profiles, networking components, and remote state storage.
 
+- [Terraform Practical 5 – Local File Management, S3 Bucket Provisioning and Object Upload/Retrieval](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-Part-5-Terraform_Local_File_S3_Upload_Get_Practical.pdf)
+
+**Topics Covered**
+
+- **5.1 Local Filesystem Management Using Terraform:** Implemented local file creation using the HashiCorp Local provider and `local_file` resource. Automated directory creation through Terraform's automatic parent-directory handling, wrote static and dynamically generated content using heredoc syntax, and exposed generated file paths and contents through Terraform outputs.
+
+- **5.2 Amazon S3 Bucket Provisioning and Secure Configuration:** Provisioned an Amazon S3 bucket using the AWS provider, configured public access blocking and server-side encryption, and implemented local file uploads using the `aws_s3_object` resource. Used `path.module`, `filemd5()` and `source_hash` to reference local files and detect content changes for object updates.
+
+- **5.3 S3 Object Retrieval and Access Verification:** Retrieved uploaded S3 object contents using the `aws_s3_object` data source and exposed the retrieved content through Terraform outputs. Verified object upload and retrieval permissions through the configured AWS IAM identity, explored presigned URLs for temporary browser access to private S3 objects, and practised Terraform formatting, initialization, validation, planning, application and cleanup workflows.
+
 ---
 
 ## Philosophy
