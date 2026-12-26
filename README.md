@@ -1410,6 +1410,16 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **5.3 S3 Object Retrieval and Access Verification:** Retrieved uploaded S3 object contents using the `aws_s3_object` data source and exposed the retrieved content through Terraform outputs. Verified object upload and retrieval permissions through the configured AWS IAM identity, explored presigned URLs for temporary browser access to private S3 objects, and practised Terraform formatting, initialization, validation, planning, application and cleanup workflows.
 
+- [Nagios Master Practical 1 – Nagios Core Installation, NRPE Agent Configuration and Remote Host and Website Monitoring](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-Part-6-Nagios-Master-Practical-1-NRPE.pdf)
+
+**Topics Covered**
+
+- **6.1 Nagios Core Installation and Plugin Configuration:** Installed Nagios Core 4.5.10 from source, configured Apache integration and web authentication, installed Nagios Plugins 2.4.12, and verified the installation through configuration validation and direct plugin execution.
+
+- **6.2 NRPE Installation and Remote Agent Configuration:** Installed the NRPE client on the Nagios control node and NRPE server on the remote Ubuntu target. Configured `nrpe.cfg`, allowed-host restrictions, TCP port 5666, remote monitoring commands, and AWS Security Group access. Verified connectivity and remote command execution using `check_nrpe`.
+
+- **6.3 Remote Host, Website and Service Monitoring:** Defined reusable monitoring commands in `commands.cfg`, registered the remote Linux server through `remote-host.cfg`, and configured services for CPU load, disk usage, logged-in users and process count using NRPE. Also configured direct HTTP website checks using `check_http` and validated the Nagios configuration before restarting the service.
+
 ---
 
 ## Philosophy
