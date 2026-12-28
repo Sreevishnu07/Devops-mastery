@@ -1420,6 +1420,17 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **6.3 Remote Host, Website and Service Monitoring:** Defined reusable monitoring commands in `commands.cfg`, registered the remote Linux server through `remote-host.cfg`, and configured services for CPU load, disk usage, logged-in users and process count using NRPE. Also configured direct HTTP website checks using `check_http` and validated the Nagios configuration before restarting the service.
 
+- [Nagios Master Practical 2 – Custom Python-Based Website Monitoring, Bash Event-Handler Automation, NRPE-Based Remote Host Monitoring, Email Notifications and Automatic Service Recovery](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-7-Nagios-2-Event-Handler-Automation-and-Automatic-Recovery-Python-Monitoring-NRPE-Email-Notifications.pdf)
+
+**Topics Covered**
+
+- **7.1 Custom Python-Based Website Monitoring:** Developed a custom Python monitoring plugin using the `requests` library to check remote website availability, handle connection failures and HTTP responses, and return appropriate Nagios plugin exit codes (`OK` and `CRITICAL`). Integrated the script into Nagios through a reusable command definition and service configuration.
+
+- **7.2 Bash Event-Handler Automation and Remote Service Recovery:** Configured a custom Bash event-handler script to respond to Nagios service-state changes. Integrated the event handler through `commands.cfg` and the service definition, configured SSH key-based authentication for the Nagios user, and enabled non-interactive remote execution to restart Apache2 on the target Ubuntu server when a critical failure was detected.
+
+- **7.3 NRPE-Based Remote Host Monitoring:** Integrated NRPE-based checks for remote system monitoring, configured remote monitoring commands and connected them to Nagios service definitions using `check_nrpe`. Verified remote monitoring and distinguished infrastructure-level checks from direct website availability monitoring.
+
+- **7.4 Email Notifications and Complete Automatic Recovery Loop:** Configured and verified Nagios email notifications for service-state changes. Simulated an Apache2 failure and demonstrated the complete recovery workflow: Nagios detected the website failure, transitioned the service into a CRITICAL state, triggered the Bash event handler, remotely restarted Apache2, and detected the subsequent recovery to an OK state.
 ---
 
 ## Philosophy
