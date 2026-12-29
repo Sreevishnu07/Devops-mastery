@@ -1431,6 +1431,18 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 - **7.3 NRPE-Based Remote Host Monitoring:** Integrated NRPE-based checks for remote system monitoring, configured remote monitoring commands and connected them to Nagios service definitions using `check_nrpe`. Verified remote monitoring and distinguished infrastructure-level checks from direct website availability monitoring.
 
 - **7.4 Email Notifications and Complete Automatic Recovery Loop:** Configured and verified Nagios email notifications for service-state changes. Simulated an Apache2 failure and demonstrated the complete recovery workflow: Nagios detected the website failure, transitioned the service into a CRITICAL state, triggered the Bash event handler, remotely restarted Apache2, and detected the subsequent recovery to an OK state.
+
+
+- [Armageddon Practical 8 – Ansible-Based System Administration, Configuration Management and Web Server Automation](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-8-Ansible-Based-System-Administration-Configuration-Management-and-Web-Server-Automation.pdf)
+
+**Topics Covered**
+
+- **8.1 Ansible Playbook Fundamentals and Declarative System Administration:** Developed and executed an Ansible playbook using `ansible-playbook`, configured inventory, privilege escalation, variables, and automatic fact gathering, and performed system administration tasks through declarative modules. Automated group and user creation, directory provisioning, file creation, ownership and permission management, and package installation while understanding Ansible's idempotent configuration-management approach.
+
+- **8.2 Firewall Configuration, Nginx Service Management, and Jinja2-Based Dynamic Web Deployment:** Installed and configured UFW and Nginx on the managed Ubuntu node, automated SSH and HTTP firewall rules using the Ansible command module, and ensured the Nginx service was started and enabled at boot. Created a dynamic HTML page using a Jinja2 template, combining playbook variables, inventory information, and gathered system facts to display the managed node's hostname, operating system, private IP address, and system architecture.
+
+- **8.3 Event-Driven Handlers, Service Reload Automation, and End-to-End Verification:** Configured an Ansible handler to reload Nginx whenever changes were made to the deployed HTML template, integrating task notifications with service lifecycle management. Verified successful web-page delivery through HTTP requests, inspected playbook execution results and handler invocation, and demonstrated idempotency by executing the playbook repeatedly without unnecessary configuration changes.
+
 ---
 
 ## Philosophy
