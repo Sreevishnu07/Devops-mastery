@@ -1443,6 +1443,20 @@ The roadmap will then integrate Ansible with **Terraform, Puppet, and Nagios**, 
 
 - **8.3 Event-Driven Handlers, Service Reload Automation, and End-to-End Verification:** Configured an Ansible handler to reload Nginx whenever changes were made to the deployed HTML template, integrating task notifications with service lifecycle management. Verified successful web-page delivery through HTTP requests, inspected playbook execution results and handler invocation, and demonstrated idempotency by executing the playbook repeatedly without unnecessary configuration changes.
 
+
+- [Armageddon Practical 9 – Role-Based Multi-Node Configuration Management and Automation with Ansible](https://github.com/Sreevishnu07/Devops-mastery/blob/main/Armageddon-9-Ansible-Role-Based-Multi-Node-Automation%28Ending%20practical%20to%20the%20INT333%20course%29.pdf)
+
+**Topics Covered**
+
+- **9.1 Role-Based Multi-Node Configuration Management and Variable Organization:** Designed a multi-node Ansible project using two managed Ubuntu servers, organized automation into separate reusable roles for Apache web-server deployment and utility-server maintenance, and configured the main playbook to target individual host groups. Practiced the standard Ansible role directory structure and centralized configuration through minimal `group_vars` and `host_vars` files, using inventory groups, host-specific variables, gathered system facts, and role-level tags.
+
+- **9.2 Apache Virtual-Host Deployment, Jinja2 Templating, and Symbolic Link Management:** Created a dedicated Apache role to install and manage the Apache service, deployed a dynamically generated HTML webpage using Jinja2 templates and host-specific variables, and configured a custom virtual host under `/etc/apache2/sites-available`. Disabled the default Apache website and enabled the custom site by creating a symbolic link under `/etc/apache2/sites-enabled`. Validated the Apache configuration and used an event-driven handler to reload Apache whenever the webpage or virtual-host configuration changed, followed by HTTP-based deployment verification.
+
+- **9.3 Utility Server Automation Using Cron, File Management, and Environment Variables:** Developed a separate utility-maintenance role to install and enable the cron service, schedule a recurring timestamp-logging task using the Ansible cron module, and manage a custom configuration file using `lineinfile`. Practiced task-level environment variable handling by supplying an environment variable to a remote command, capturing its output using `register`, and displaying the result through Ansible debug tasks.
+
+- **9.4 Conditional Execution, Tags, and Structured Error Handling:** Implemented operating-system validation using gathered facts and Ansible assertions, applied tags for selective execution of individual roles and tasks, and demonstrated structured error handling using `block`, `rescue`, and `always`. Triggered an intentional command failure to verify rescue execution and guaranteed execution of cleanup or reporting tasks through the always section. Validated inventory, playbook syntax, managed-node connectivity, role execution, service states, symbolic links, cron configuration, HTTP responses, and idempotent configuration management.
+
+
 ---
 
 ## Philosophy
